@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nhà bếp - bếp ăn</title>
+    <link rel="stylesheet" href="Style/bep_an.css">
+    <script type="text/javascript" src=""></script>
+    <script type="text/javascript" src=""> </script>
+</head>
+</head>
+
+<body>
+    <div id="full">
+        <div id="sdt">
+            <p id="sdttrai">
+                <img id="logo" src="img/Khank.png" alt="">
+                <img id="icon" src="img/icon_call.png"> &nbsp;<b>Call: 0869632923</b>
+            </p>
+        </div>
+        <div id="sdn">
+            <div id="sdtphai">
+                <a id="dn" href="dang_nhap.html"> <img id="icon" src="img/icon_dang_nhap.png"><b>Đăng nhập</b></a>&ensp;&ensp;
+                <a id="dn" href="dang_ky.html"> <img id="icon" src="img/icon_dang_ky.png"><b>Đăng ký</b></a>&ensp;&ensp;
+                <a id="dn" href=""> <img id="icon" src="img/icon_thong_bao.png"><b>Thông báo</b></a>
+            </div>
+        </div>
+        <div id="menu">
+            <div id="nuttt"><a id="nut" href="trang_chu.html"><b>HOME</b></a></div>&emsp;
+            <div id="nutt"><a id="nut" href="gioi_thieu.html"><b>GIỚI THIỆU</b></a></div>&emsp;
+            <div id="nutt"><a id="nut" href="tin_tuc.html"><b>TIN TỨC</b></a></div>&emsp;
+            <div id="nutt"><a id="nut" href=""><b>LIÊN HỆ</b></a></div>&emsp;
+            <button id="nutttt" onclick="openPopup()"> <div id="nutt"><b>ĐƠN HÀNG</b></div></button>
+            
+            <div id="popup" class="popup-container" style="display: none;">
+                <span class="popup-close" onclick="closePopup()">Đóng</span>
+                <h2>Đơn hàng</h2>
+                <div id="cart"></div>
+            </div>
+            <script>
+                
+                function openPopup() {
+                    var popup = document.getElementById('popup');
+                    popup.style.display = 'block';
+                }
+
+                
+                function closePopup() {
+                    var popup = document.getElementById('popup');
+                    popup.style.display = 'none';
+                }
+            </script>
+            <input id="timkiem" type="text" placeholder="Nhập mặc hàng bạn cần tìm....."><span class="icon-search"></span>
+        </div>
+
+        <div class="Slider">
+            <div class="sliderimgs">
+                <img src="img/phong_an/an.jpg" alt="img1" class="imgslider1">
+            </div>
+            <div class="lableslidert">
+                <label for="img1"></label>
+                <label for="img2"></label>
+                <label for="img3"></label>
+                <label for="img4"></label>
+                <label for="img5"></label>
+            </div>
+        </div>
+        <div id="qc">
+            <div id="anhphong"><img id="cacphong" src="img/phong_khach.jpg" alt=""><a href="phong_khach.html"> Phòng khách</a></div>
+            <div id="anhphong"><img id="cacphong" src="img/phong_lam_viec.jpg" alt=""><a href="phong_lam_viec.html"> Phòng làm việc</a></div>
+            <div id="anhphong"><img id="cacphong" src="img/nha_bep.jpg" alt=""><a href="bep_an.html"> Nhà bếp - bếp ăn</a></div>
+            <div id="anhphong"><img id="cacphong" src="img/phong_ngu.jpg" alt=""><a href="phong_ngu.html">Phòng ngủ</a></div>
+            <div id="anhphong"><img id="cacphong" src="img/decor.jpg" alt=""><a href="do_decor.html">Đồ decor</a></div>
+            <div id="anhphong"><img id="cacphong" src="img/den_tran.jpg" alt=""><a href="den.html">Đèn</a></div>
+        </div>
+        <div id="banchay">
+            <p id="pa"><b>Bán chạy trong danh mục </b></p>
+            <div class="slider">
+                <div class="list">
+                    <div class="item">
+                        <img class="hinh" src="img/phong_an/004.jpg">
+                        <p class="tenswitch"><a href="">Bàn ăn Peak hiện đại mặt Ceramic vân mây</a></p>
+                        <p class="dongia"><span id="giaban">1.770$</span> &emsp;
+                            <button id="them" onclick="addToCart('Bàn ăn Peak hiện đại mặt Ceramic vân mây', 1770)">Thêm vào giỏ hàng</button>
+                        </p>
+                    </div>
+                    <div class="item">
+                        <img class="hinh" src="img/phong_an/003.jpg">
+                        <p class="tenswitch"><a href="">Bàn ăn Breeze mặt kính bronze/GM2</a></p>
+                        <p class="dongia"><span id="giaban">10.800$</span> &emsp;
+                            <button id="them" onclick="addToCart('BBàn ăn Breeze mặt kính bronze/GM2', 10800)">Thêm vào giỏ hàng</button>
+                        </p>
+                    </div>
+                    <div class="item">
+                        <img class="hinh" src="img/phong_an/006.jpg">
+                        <p class="tenswitch"><a href="">Ghế Rodin 1100538Z</a></p>
+                        <p class="dongia"><span id="giaban">560$</span> &emsp;
+                            <button id="them" onclick="addToCart('Ghế Rodin 1100538Z', 560)">Thêm vào giỏ hàng</button>
+                        </p>
+                    </div>
+                    <div class="item">
+                        <img class="hinh" src="img/phong_an/010.jpg">
+                        <p class="tenswitch"><a href="">Ghế bar Tulij màu petrol xanh dương</a></p>
+                        <p class="dongia"><span id="giaban">1.102$</span> &emsp;
+                            <button id="them" onclick="addToCart('Ghế bar Tulij màu petrol xanh dương', 1102)">Thêm vào giỏ hàng</button>
+                        </p>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button id="prev"><</button>
+                    <button id="next">></button>
+                </div>
+                <ul class="dots">
+                    <li class="active"></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+            </div>
+            <script src="java/app.js"></script>
+        </div>
+        <section id="thanbai">
+            <p id="pa"><b>Bàn ăn</b></p>
+            <div class="switch">
+                <img class="hinhswitch" src="img/phong_an/001.jpg">
+                <p class="tenswitch"><a href="">Bàn ăn 6 chỗ Coastal</a></p>
+                <p class="dongia"><span id="giaban">412$</span> &emsp;
+                    <button id="them" onclick="addToCart('Bàn ăn 6 chỗ Coastal', 412)">Thêm vào giỏ hàng</button>
+                </p>
+            </div>
+            <div class="switch">
+                <img class="hinhswitch" src="img/phong_an/002.jpg">
+                <p class="tenswitch"><a href="">Bàn ăn 8 chỗ Coastal</a></p>
+                <p class="dongia"><span id="giaban">460$</span> &emsp;
+                    <button id="them" onclick="addToCart('Bàn ăn 8 chỗ Coastal', 460)">Thêm vào giỏ hàng</button>
+                </p>
+            </div>
+        </section>
+        <section id="thanbai">
+            <p id="pa"><b>Ghế</b></p>
+            <div class="switch">
+                <img class="hinhswitch" src="img/phong_an/006.jpg">
+                <p class="tenswitch"><a href="">Ghế Rodin 1100538Z</a></p>
+                <p class="dongia"><span id="giaban">456$</span> &emsp;
+                    <button id="them" onclick="addToCart('Ghế Rodin 1100538Z', 456)">Thêm vào giỏ hàng</button>
+                </p>
+            </div>
+            </section>
+            <section id="thanbai">
+                <p id="pa"><b>Ghế bar</b></p>
+                <div class="switch">
+                    <img class="hinhswitch" src="img/phong_an/009.jpg">
+                    <p class="tenswitch"><a href="">Ghế bar Palm da L4J</a></p>
+                    <p class="dongia"><span id="giaban">887$</span> &emsp;
+                        <button id="them" onclick="addToCart('Ghế bar Palm da L4J', 887)">Thêm vào giỏ hàng</button>
+                    </p>
+                </div>
+                <div class="switch">
+                    <img class="hinhswitch" src="img/phong_an/010.jpg">
+                    <p class="tenswitch"><a href="">Ghế bar Tulij màu petrol xanh dương</a></p>
+                    <p class="dongia"><span id="giaban">832$</span> &emsp;
+                        <button id="them" onclick="addToCart('Ghế bar Tulij màu petrol xanh dương', 832)">Thêm vào giỏ hàng</button>
+                    </p>
+                </div>
+                </section>
+                <section id="thanbai">
+                    <p id="pa"><b>Tủ ly</b></p>
+                    <div class="switch">
+                        <img class="hinhswitch" src="img/phong_an/011.jpg">
+                        <p class="tenswitch"><a href="">Tủ ly cao Lake CS6076-4 màu smoke</a></p>
+                        <p class="dongia"><span id="giaban">6.880$</span> &emsp;
+                            <button id="them" onclick="addToCart('Tủ ly cao Lake CS6076-4 màu smoke', 6880)">Thêm vào giỏ hàng</button>
+                        </p>
+                    </div>
+                    </section>
+                    <section id="thanbai">
+                        <p id="pa"><b>Armchair</b></p>
+                    <div class="switch">
+                        <img class="hinhswitch" src="img/phong_an/014.jpg">
+                        <p class="tenswitch"><a href="">Armchair có tay Maxine da AB1085</a></p>
+                        <p class="dongia"><span id="giaban">807$</span> &emsp;
+                            <button id="them" onclick="addToCart('Armchair có tay Maxine da AB1085', 807)">Thêm vào giỏ hàng</button>
+                        </p>
+                    </div>
+                </section>
+                <script>
+                    let cart = [];
+                    function addToCart(name, price) {
+                        cart.push({ name, price });
+                        updateCart();
+                    }
+                    function updateCart() {
+                        let cartDisplay = document.getElementById('cart');
+                        cartDisplay.innerHTML = '<h3>Các sản phẩm</h3>';
+                        let totalPrice = 0;
+                        cart.forEach(item => {
+                            cartDisplay.innerHTML += `<p>${item.name} - $${item.price}</p>`;
+                            totalPrice += item.price;
+                        });
+                        cartDisplay.innerHTML += `<strong>Tổng giá tiền: $ ${totalPrice}<p style="background-color: red; width:110px; border-radius: 5px; text-align: center;"> Thanh toán </p> <p style="background-color: #bebebe; width: 110px; height: 36px; border-radius: 5px; text-align: center;">Hủy</p> </strong>`;
+                    } product
+                </script>
+        <div id="footer">
+            <div id="cuoi1">
+                <div id="bla"></div>
+                <p><b>NỘI THẤT KHANK</b></p>
+                Nội Thất KHANK là thương hiệu đến từ VIỆT NAM với gần 0.0 năm kinh nghiệm trong việc sản xuất và xuất
+                khẩu
+                nội thất đạt chuẩn quốc tế.
+            </div>
+            <div id="cuoi2">
+                <div id="bla"></div>
+                <p><b>DỊCH VỤ</b></p>
+                Chính Sách Bán Hàng <br>
+                Chính Sách Giao Hàng & Lắp Đặt <br>
+                Chính Sách Đổi Trả <br>
+                Chính Sách Bảo Hành & Bảo Trì <br>
+                Khách Hàng Thân Thiết - KHANKmie <br>
+                Chính Sách Đối Tác Bán Hàng
+            </div>
+            <div id="cuoi3">
+                <div id="bla"></div>
+                <p><b>THÔNG TIN LIÊN HỆ</b></p>
+                Showroom: 162 HT17, P. Hiệp Thành, Q. 12, TP. HCM | Hotline: 0869 6*2 9**
+                Experience Store 1: S05.03-S18 phân khu The Rainbow | Vinhomes Grand Park, TP. Thủ Đức | Hotline: 0869
+                6*2 9** <br>
+                Experience Store 2: S3.03-Sh15 phân khu Sapphire | Vinhomes Smart City, Hà Nội | Hotline: 0869 6*2 9**
+                <br>
+                Experience Store 3: S2.09-Sh19 phân khu Sapphire | Vinhomes Ocean Park, Hà Nội | Hotline: 0869 6*2 9**
+                <br>
+                0869 6*2 9** (Hotline/Zalo) <br>
+                0869 6*2 9** (Đội Giao Hàng) <br>
+                cskh@khank.com.vn <br>
+                Công Ty Cổ Phần Hợp Tác Kinh Tế Và Xuất Nhập Khẩu NHK - STK: ************** - ****** CN HCM
+
+            </div>
+            <div id="cuoi4">
+                <div id="bla"></div>
+                <p><b>FANPAGE</b></p>
+            </div>
+            <div id="nguon">
+                <b>Web được sử dụng với mục đích làm bài báo cáo môn TH thiết kế web <br>
+                    Không mang bất cứ mục đích gì khác
+                    <b>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

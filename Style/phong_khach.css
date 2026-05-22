@@ -1,0 +1,495 @@
+body {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+/*--------------------------------------------------------------------------------------------------*/
+#full {
+    width: 1400px;
+    height: 2000px;
+}
+
+/*-------------------------------------------------------------------------------------------------------*/
+#sdt {
+    height: 90px;
+    width: 1000px;
+    background-image: linear-gradient(#e7e7e7, #d3d3d3);
+    line-height: 45px;
+    float: left;
+    display: flex;
+    align-items: center;
+}
+
+#sdn {
+    height: 90px;
+    width: 400px;
+    background-image: linear-gradient(#e7e7e7, #d3d3d3);
+    line-height: 45px;
+    float: left;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+p#sdttrai {
+    width: 300px;
+    height: 45px;
+    font-size: 18px;
+    text-align: center;
+    align-items: center;
+}
+
+a#dn {
+    width: 200px;
+    font-size: 17px;
+    text-align: center;
+    line-height: 45px;
+}
+
+img#icon {
+    width: 33px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+img#icon:hover {
+    width: 36.5px;
+}
+
+/*------------------------------------------------------------------------------------------------*/
+#menu {
+    width: 1400px;
+    height: 40px;
+    background-image: linear-gradient(#d3d3d3, #e7e7e7);
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    line-height: 40px;
+}
+
+#nutt {
+    width: 115px;
+    height: 36px;
+    text-align: center;
+    line-height: 35px;
+}
+
+#nuttt {
+    width: 115px;
+    height: 36px;
+    text-align: center;
+    line-height: 35px;
+    background-color: #bebebe;
+    border-radius: 1px;
+}
+
+#nutt:hover {
+    background-color: #c4c4c4;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+#nuttt:hover {
+    background-color: #b0b0b0;
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+a#nut {
+    width: 30px;
+    height: 35px;
+    color: #17009b;
+}
+
+a#nut:hover {
+    color: rgb(1, 0, 33);
+}
+#timkiem {
+    width: 280px;
+    height: 29.9px;
+    -moz-border-radius: 9px;
+    -webkit-border-radius: 9px;
+    -ms-border-radius: 9px;
+    -o-border-radius: 9px;
+    border-radius: 9px;
+    position: relative;
+    top: 0px;
+    left: 237px;
+    font-size: 15px;
+}
+
+#timkiem:hover {
+    height: 34px;
+    border-radius: 20px;
+}
+
+/*------------------------------------------------------------------------------------------------*/
+.Slider {
+    width: 100%;
+    height: 400px;
+    margin: 0 auto;
+    overflow: hidden;
+    /*slider thụt xuống khỏi menu*/
+    background-color: #f2f2f2;
+}
+
+
+/*------------------------------------------------------------------------------------------------*/
+#qc {
+    width: 1400px;
+    height: 210px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: #f2f2f2;
+}
+
+#anhphong {
+    width: 220px;
+    height: 150px;
+    background-color: white;
+    float: left;
+    font-size: 19px;
+    padding-top: 0.03px;
+    border-radius: 5%;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+}
+
+#cacphong {
+    width: 200px;
+    border-radius: 4%;
+    box-shadow: 5px 5px 5px 5px #e4e4e4;
+}
+
+#anhphong:hover {
+    background-color: #eaeaea;
+    color: rgb(104, 0, 0);
+}
+
+#cacphong:hover {
+    width: 215px;
+    transition: 0.4s;
+    box-shadow: 5px 5px 5px 5px #c6c6c6;
+}
+
+/*-----bán chạy-------------------------------------------------------------------------------------------*/
+.slider{
+    width: 1300px;
+    max-width: 100vw;
+    height: 400px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+.item {
+    border-radius: 5px;
+    height: 380px;
+    border-radius: 5px;
+    border: 1px dashed #521042;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.slider .list{
+    position: absolute;
+    width: max-content;
+    height: 230px;
+    left: 0;
+    top: 0;
+    display: flex;
+    transition: 1s;
+}
+.slider .list .hinh{
+    width: 430px;
+    max-width: 100vw;
+    height: 230px;
+    border-radius: 3%;
+    object-fit: cover;
+}
+.slider .buttons{
+    position: absolute;
+    top: 45%;
+    left: 5%;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+.slider .buttons button{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(211, 202, 202, 0.825);
+    color: #fff;
+    border: none;
+    font-family: monospace;
+    font-weight: bold;
+}
+.slider .dots{
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    color: #fff;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.slider .dots li{
+    list-style: none;
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    margin: 10px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.slider .dots li.active{
+    width: 30px;
+}
+@media screen and (max-width: 768px){
+    .slider{
+        height: 400px;
+    }
+}
+/*///////////////////////////////////////////*/
+.tenswitch {
+    margin-top: 5px;
+    vertical-align: top;
+    height: 40px;
+}
+
+.tenswitch a {
+    font-weight: bold;
+    color: #580b1d;
+    font-size: 14px;
+}
+
+.tenswitch a:hover {
+    font-style: italic;
+}
+
+.dongia {
+    height: 20px;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+#giaban {
+    color: red;
+    font-size: 16px;
+}
+
+del {
+    color: rgb(91, 90, 90);
+}
+.nutchonmua {
+    width: 30px;
+}
+/*-------------------------------------------------------------------------------------------------*/
+
+
+img#logo {
+    width: 112px;
+}
+#thanbai {
+    width: 1400px;
+    height: 380px;
+}
+
+p#pa {
+    width: 1400px;
+    height: 30px;
+    font-size: 19px;
+    text-align: center;
+    background-image: linear-gradient(#e7e7e7, #cacaca);
+    color: #580b1d;
+}
+
+/* CSS cho cửa sổ popup */
+.popup-container {
+    width: 900px;
+    height: 700px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 50%;
+    left: 67.5%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    padding: 20px;
+}
+
+.popup-close {
+    width: 60px;
+    height: 34px;
+    position: absolute;
+    top: 1px;
+    right: 0px;
+    cursor: pointer;
+    border-radius: 4px;
+    background-color: red;
+}
+
+#them {
+    width: 135px;
+    height: 27px;
+    border-radius: 6px;
+    border: none;
+    background-image: linear-gradient(#ff8a3c, #fffbc4);
+}
+#them:hover {
+    width: 155px;
+    height: 27px;
+    border-radius: 6px;
+    border: none;
+    background-image: linear-gradient(#ffc4c4, #fb5c26);
+    transition: width 0.5s;
+}
+button#nutttt {
+    width: 115px;
+    height: 36px;
+    border: none;
+    color: #17009b;
+    background-image: linear-gradient(#d3d3d3, #e7e7e7);
+    font-size: 16.5px;
+    border-radius: 10px;
+    font-family: 'Times New Roman';
+}
+
+button#nutttt:hover {
+    color: red;
+}
+/*----------------------------------------------------------------------------------------------*/
+
+.switch>img {
+    width: 265px;
+    border-radius: 5%;
+}
+
+.switch {
+    width: 274px;
+    height: 280px;
+    margin: 3px;
+    border-radius: 5%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+    float: left;
+    background-color: white;
+}
+
+
+.tenswitch {
+    margin-top: 5px;
+    vertical-align: top;
+    height: 40px;
+}
+
+.tenswitch a {
+    font-weight: bold;
+    color: #580b1d;
+    font-size: 14px;
+}
+
+.tenswitch a:hover {
+    font-style: italic;
+}
+
+.hinhswitch {
+
+    transition: all 0.2s ease;
+
+}
+
+.hinhswitch:hover {
+    width: 274px;
+    transition: 0.4s;
+}
+
+.dongia {
+    height: 20px;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+#giaban {
+    color: red;
+    font-size: 16px;
+}
+
+del {
+    color: rgb(91, 90, 90);
+}
+
+.nutchonmua {
+    height: 30px;
+}
+
+/*------------------------------------------------------------------------------------------------*/
+#footer {
+    width: 1400px;
+    height: 460px;
+    background-color: #c3c3c3;
+    float: left;
+}
+
+#cuoi1 {
+    width: 350px;
+    height: 400px;
+    float: left;
+}
+
+#cuoi2 {
+    width: 350px;
+    height: 400px;
+    float: left;
+}
+
+#cuoi3 {
+    width: 350px;
+    height: 400px;
+    float: left;
+}
+
+#cuoi4 {
+    width: 350px;
+    height: 400px;
+    float: left;
+}
+
+#cuoi1,
+#cuoi2,
+#cuoi3,
+#cuoi4,
+#bla {
+    text-align: left;
+    background-image: linear-gradient(#e7e7e7, #d3d3d3);
+}
+
+#bla {
+    width: 70px;
+    height: 400px;
+    float: left;
+}
+
+/*---------------------------------------------------------------------------------------------------*/
+#nguon {
+    width: 1400px;
+    height: 65px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+/*---lệnh dùng chung------------------------------------------------------------------------------------------------------*/
+a {
+    text-decoration: none;
+}
+
+/*---------------------------------------------------------------------------------------------------------*/

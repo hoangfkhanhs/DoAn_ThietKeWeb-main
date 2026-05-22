@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tin tức</title>
+    <link rel="stylesheet" href="Style/tin_tuc.css">
+    <script type="text/javascript" src="jquery-1.9.1.min.js"></script>
+    <script type="text/javascript" src="Slider.js"> </script>
+</head>
+
+<body>
+    <div id="full">
+        <div id="sdt">
+            <p id="sdttrai">
+                <img id="logo" src="img/Khank.png" alt="">
+                <img id="icon" src="img/icon_call.png"> &nbsp;<b>Call: 0869 632 923</b>
+            </p>
+        </div>
+        <div id="sdn">
+            <div id="sdtphai">
+                <a id="dn" href="dang_nhap.html"> <img id="icon" src="img/icon_dang_nhap.png"><b>Đăng
+                        nhập</b></a>&ensp;&ensp;
+                <a id="dn" href="dang_ky.html"> <img id="icon" src="img/icon_dang_ky.png"><b>Đăng ký</b></a>&ensp;&ensp;
+                <a id="dn" href=""> <img id="icon" src="img/icon_thong_bao.png"><b>Thông báo</b></a>
+            </div>
+        </div>
+        <div id="menu">
+            <div id="nuttt"><a id="nut" href="trang_chu.html"><b>HOME</b></a></div>&emsp;
+            <div id="nutt"><a id="nut" href="gioi_thieu.html"><b>GIỚI THIỆU</b></a></div>&emsp;
+            <div id="nutt"><a id="nut" href="tin_tuc.html"><b>TIN TỨC</b></a></div>&emsp;
+            <div id="nutt"><a id="nut" href=""><b>LIÊN HỆ</b></a></div>&emsp;
+            <button id="nutttt" onclick="openPopup()">
+                <div id="nutt"><b>ĐƠN HÀNG</b></div>
+            </button>
+
+            <div id="popup" class="popup-container" style="display: none;">
+                <span class="popup-close" onclick="closePopup()">Đóng</span>
+                <h2>Đơn hàng</h2>
+                <div id="cart"></div>
+            </div>
+            <script>
+
+                function openPopup() {
+                    var popup = document.getElementById('popup');
+                    popup.style.display = 'block';
+                }
+
+
+                function closePopup() {
+                    var popup = document.getElementById('popup');
+                    popup.style.display = 'none';
+                }
+            </script>
+            <input id="timkiem" type="text" placeholder="Nhập mặc hàng bạn cần tìm....."><span
+                class="icon-search"></span>
+        </div>
+        <div class="slider">
+            <div class="list">
+                <div class="item">
+                    <img src="img/cvn_slideshow_1.jpg" alt="">
+                </div>
+                <div class="item">
+                    <img src="img/123.webp" alt="">
+                </div>
+                <div class="item">
+                    <img src="img/124.webp" alt="">
+                </div>
+                <div class="item">
+                    <img src="img/125.webp" alt="">
+                </div>
+            </div>
+            <div class="buttons">
+                <button id="prev">
+                    < </button>
+                        <button id="next">></button>
+            </div>
+            <ul class="dots">
+                <li class="active"></li>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+        <script src="java/app.js"></script>
+        <div id="qc">
+            <div id="anhphong"><img id="cacphong" src="img/phong_khach.jpg" alt=""><a href="phong_khach.html"> Phòng
+                    khách</a></div>
+            <div id="anhphong"><img id="cacphong" src="img/phong_lam_viec.jpg" alt=""><a href="phong_lam_viec.html">
+                    Phòng làm việc</a></div>
+            <div id="anhphong"><img id="cacphong" src="img/nha_bep.jpg" alt=""><a href="bep_an.html"> Nhà bếp - bếp
+                    ăn</a></div>
+            <div id="anhphong"><img id="cacphong" src="img/phong_ngu.jpg" alt=""><a href="phong_ngu.html">Phòng ngủ</a>
+            </div>
+            <div id="anhphong"><img id="cacphong" src="img/decor.jpg" alt=""><a href="do_decor.html">Đồ decor</a></div>
+            <div id="anhphong"><img id="cacphong" src="img/den_tran.jpg" alt=""><a href="den.html">Đèn</a></div>
+        </div>
+        <div id="gioithieu">
+            <p id="p1"><b> Khuyến mãi cho bạn</b></p>
+            <div id="vocher">
+                <img id="sale" src="img/sale_001.png" alt="">
+                <img id="sale" src="img/sale_002.png" alt="">
+                <img id="sale" src="img/sale_003.png" alt="">
+            </div>
+            <div id="banchay">
+                <p id="pa"><b>Bán chạy</b></p>
+                <div class="slider">
+                    <div class="list">
+                        <div class="item">
+                            <img class="hinh" src="img/do_decor/001.jpg">
+                            <p class="tenswitch"><a href="">Bình Aila Turquoise</a></p>
+                            <p class="dongia"><span id="giaban">498$</span>&emsp;
+                                <button id="them" onclick="addToCart('Bình Aila Turquoise', 498)">Thêm vào giỏ
+                                    hàng</button>
+                            </p>
+                        </div>
+                        <div class="item">
+                            <img class="hinh" src="img/do_decor/011.jpg">
+                            <p class="tenswitch"><a href="">Bộ 2 tượng chặn sách Bookend hình đầu ngựa đế trắng
+                                    53431</a>
+                            </p>
+                            <p class="dongia"><span id="giaban">144$</span>&emsp;
+                                <button id="them"
+                                    onclick="addToCart('Bộ 2 tượng chặn sách Bookend hình đầu ngựa đế trắng 53431', 144)">Thêm
+                                    vào giỏ hàng</button>
+                            </p>
+                        </div>
+                        <div class="item">
+                            <img class="hinh" src="img/do_decor/009.jpg">
+                            <p class="tenswitch"><a href="">Bộ 2 tượng chặn sách Bookend hình con ngựa 52126</a></p>
+                            <p class="dongia"><span id="giaban">76$</span>&emsp;
+                                <button id="them"
+                                    onclick="addToCart('Bộ 2 tượng chặn sách Bookend hình con ngựa 52126', 76)">Thêm vào
+                                    giỏ hàng</button>
+                            </p>
+                        </div>
+                        <div class="item">
+                            <img class="hinh" src="img/do_decor/007.jpg">
+                            <p class="tenswitch"><a href="">Bộ 2 nến Chandelles màu da 156878C</a></p>
+                            <p class="dongia"><span id="giaban">528$</span>&emsp;
+                                <button id="them" onclick="addToCart('Bộ 2 nến Chandelles màu da 156878C', 528)">Thêm
+                                    vào giỏ hàng</button>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="buttons">
+                        <button id="prev">
+                            << /button>
+                                <button id="next">></button>
+                    </div>
+                    <ul class="dots">
+                        <li class="active"></li>
+                        <li></li>
+                        <li></li>
+                        <li></li>
+                    </ul>
+                </div>
+                <script src="java/app.js"></script>
+            </div>
+            <div id="tintuc">
+                <p id="p2"><b>Bản tin</b></p>
+                <marquee width="100%" direction="right">
+                    Tin tức tuần qua
+                </marquee>
+                <div id="tin"> <img id="anh_tin" src="img/tintuc_001.jpg" alt="">
+                    <b><br>&emsp; Tham vọng dẫn đầu ngành nội thất Việt của Come Home</b><br><br>
+                    &nbsp; Ông lớn bán lẻ Central Retail định vị Come Home là thương hiệu nội thất bản địa phục vụ tập
+                    khách
+                    hàng Việt với mục tiêu thống trị thị trường.
+                </div>
+                <div id="tin"> <img id="anh_tin" src="img/tintuc_002.jpg" alt="">
+                    <b><br>&emsp; Việt Nam là nhà sản xuất đồ nội thất lớn thứ 6 thế giới</b><br><br>
+                    &nbsp; Trong thập niên qua, Việt Nam vươn lên ngoạn mục trong chuỗi cung ứng nội thất toàn cầu,
+                    thành nhà sản xuất lớn thứ 6 thế giới năm 2023.
+                </div>
+                <div id="tin"> <img id="anh_tin" src="img/tintuc_003.jpg" alt="">
+                    <b><br>&emsp; Căn hộ 79 m2 sơn hiệu ứng 70% diện tích để giống hang tự nhiên</b><br><br>
+                    &nbsp; TP HCM - Trần được tạo hình bằng khuôn thạch cao đúc các chi tiết bo cong, kết hợp sơn hiệu
+                    ứng 70% diện tích, giúp căn hộ giống một hang tự nhiên.
+                </div>
+                <div id="tin"> <img id="anh_tin" src="img/tintuc_004.jpg" alt="">
+                    <b><br>&emsp; Hệ thống đèn trong nhà nên chọn ánh sáng vàng hay trắng?</b><br><br>
+                    &nbsp; Không gian nhà nên có hệ thống chiếu sáng trực tiếp và gián tiếp, kết hợp cả ánh sáng vàng -
+                    trắng, theo chuyên gia.
+                </div>
+                <div id="tin"> <img id="anh_tin" src="img/tintuc_001.jpg" alt="">
+                    <b><br>&emsp; Tham vọng dẫn đầu ngành nội thất Việt của Come Home</b><br><br>
+                    &nbsp; Ông lớn bán lẻ Central Retail định vị Come Home là thương hiệu nội thất bản địa phục vụ tập
+                    khách
+                    hàng Việt với mục tiêu thống trị thị trường.
+                </div>
+                <div id="tin"> <img id="anh_tin" src="img/tintuc_002.jpg" alt="">
+                    <b><br>&emsp; Việt Nam là nhà sản xuất đồ nội thất lớn thứ 6 thế giới</b><br><br>
+                    &nbsp; Trong thập niên qua, Việt Nam vươn lên ngoạn mục trong chuỗi cung ứng nội thất toàn cầu,
+                    thành nhà sản xuất lớn thứ 6 thế giới năm 2023.
+                </div>
+                <div id="tin"> <img id="anh_tin" src="img/tintuc_003.jpg" alt="">
+                    <b><br>&emsp; Căn hộ 79 m2 sơn hiệu ứng 70% diện tích để giống hang tự nhiên</b><br><br>
+                    &nbsp; TP HCM - Trần được tạo hình bằng khuôn thạch cao đúc các chi tiết bo cong, kết hợp sơn hiệu
+                    ứng 70% diện tích, giúp căn hộ giống một hang tự nhiên.
+                </div>
+                <div id="tin"> <img id="anh_tin" src="img/tintuc_004.jpg" alt="">
+                    <b><br>&emsp; Hệ thống đèn trong nhà nên chọn ánh sáng vàng hay trắng?</b><br><br>
+                    &nbsp; Không gian nhà nên có hệ thống chiếu sáng trực tiếp và gián tiếp, kết hợp cả ánh sáng vàng -
+                    trắng, theo chuyên gia.
+                </div>
+                <div><img id="anhsale" src="img/sale_004.jpg" alt=""></div>
+            </div>
+        </div>
+        <script>
+            let cart = [];
+            function addToCart(name, price) {
+                cart.push({ name, price });
+                updateCart();
+            }
+            function updateCart() {
+                let cartDisplay = document.getElementById('cart');
+                cartDisplay.innerHTML = '<h3>Các sản phẩm</h3>';
+                let totalPrice = 0;
+                cart.forEach(item => {
+                    cartDisplay.innerHTML += `<p>${item.name} - $${item.price}</p>`;
+                    totalPrice += item.price;
+                });
+                cartDisplay.innerHTML += `<strong>Tổng giá tiền: $ ${totalPrice}<p style="background-color: red; width:110px; border-radius: 5px; text-align: center;"> Thanh toán </p> <p style="background-color: #bebebe; width: 110px; height: 36px; border-radius: 5px; text-align: center;">Hủy</p> </strong>`;
+            } product
+        </script>
+        <div id="footer">
+            <div id="cuoi1">
+                <div id="bla"></div>
+                <p><b>NỘI THẤT KHANK</b></p>
+                Nội Thất KHANK là thương hiệu đến từ VIỆT NAM với gần 0.0 năm kinh nghiệm trong việc sản xuất và xuất
+                khẩu
+                nội thất đạt chuẩn quốc tế.
+            </div>
+            <div id="cuoi2">
+                <div id="bla"></div>
+                <p><b>DỊCH VỤ</b></p>
+                Chính Sách Bán Hàng <br>
+                Chính Sách Giao Hàng & Lắp Đặt <br>
+                Chính Sách Đổi Trả <br>
+                Chính Sách Bảo Hành & Bảo Trì <br>
+                Khách Hàng Thân Thiết - KHANKmie <br>
+                Chính Sách Đối Tác Bán Hàng
+            </div>
+            <div id="cuoi3">
+                <div id="bla"></div>
+                <p><b>THÔNG TIN LIÊN HỆ</b></p>
+                Showroom: 162 HT17, P. Hiệp Thành, Q. 12, TP. HCM | Hotline: 0869 6*2 9**
+                Experience Store 1: S05.03-S18 phân khu The Rainbow | Vinhomes Grand Park, TP. Thủ Đức | Hotline: 0869
+                6*2 9** <br>
+                Experience Store 2: S3.03-Sh15 phân khu Sapphire | Vinhomes Smart City, Hà Nội | Hotline: 0869 6*2 9**
+                <br>
+                Experience Store 3: S2.09-Sh19 phân khu Sapphire | Vinhomes Ocean Park, Hà Nội | Hotline: 0869 6*2 9**
+                <br>
+                0869 6*2 9** (Hotline/Zalo) <br>
+                0869 6*2 9** (Đội Giao Hàng) <br>
+                cskh@khank.com.vn <br>
+                Công Ty Cổ Phần Hợp Tác Kinh Tế Và Xuất Nhập Khẩu NHK - STK: ************** - ****** CN HCM
+
+            </div>
+            <div id="cuoi4">
+                <div id="bla"></div>
+                <p><b>FANPAGE</b></p>
+            </div>
+            <div id="nguon">
+                <b>Web được sử dụng với mục đích làm bài báo cáo môn TH thiết kế web <br>
+                    Không mang bất cứ mục đích gì khác
+                    <b>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

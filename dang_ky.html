@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký</title>
+    <link rel="stylesheet" href="Style/dang_ky.css">
+    <script src="java/dang_ky.js"></script>
+</head>
+</head>
+
+<body>
+    <div id="full">
+        <div id="sdt">
+            <p id="sdttrai">
+                <img id="logo" src="img/Khank.png" alt="">
+                <img id="icon" src="img/icon_call.png"> &nbsp;<b>Call: 0869632923</b>
+            </p>
+        </div>
+        <div id="sdn">
+            <div id="sdtphai">
+                <a id="dn" href="dang_nhap.html"> <img id="icon" src="img/icon_dang_nhap.png"><b>Đăng nhập</b></a>&ensp;&ensp;
+                <a id="dn" href="dang_ky.html"> <img id="icon" src="img/icon_dang_ky.png"><b>Đăng ký</b></a>&ensp;&ensp;
+                <a id="dn" href=""> <img id="icon" src="img/icon_thong_bao.png"><b>Thông báo</b></a>
+            </div>
+        </div>
+        <div id="menu">
+            <div id="nuttt"><a id="nut" href="trang_chu.html"><b>HOME</b></a></div>&emsp;
+            <div id="nutt"><a id="nut" href="gioi_thieu.html"><b>GIỚI THIỆU</b></a></div>&emsp;
+            <div id="nutt"><a id="nut" href="tin_tuc.html"><b>TIN TỨC</b></a></div>&emsp;
+            <div id="nutt"><a id="nut" href=""><b>LIÊN HỆ</b></a></div>&emsp;
+            <button id="nutttt" onclick="openPopup()"> <div id="nutt"><b>ĐƠN HÀNG</b></div></button>
+            
+            <div id="popup" class="popup-container" style="display: none;">
+                <span class="popup-close" onclick="closePopup()">Đóng</span>
+                <h2>Đơn hàng</h2>
+                <div id="cart"></div>
+            </div>
+            <script>
+                
+                function openPopup() {
+                    var popup = document.getElementById('popup');
+                    popup.style.display = 'block';
+                }
+
+                
+                function closePopup() {
+                    var popup = document.getElementById('popup');
+                    popup.style.display = 'none';
+                }
+            </script>
+            <input id="timkiem" type="text" placeholder="Nhập mặc hàng bạn cần tìm....."><span class="icon-search"></span>
+        </div>
+        <div id="dangky">
+            <form action="#" name="dangky" method="post" onSubmit="return KiemTraThongTin()">
+                <fieldset widht="300" height="500">
+                    <legend><b>Thông tin cá nhân</b></legend>
+                    <table>
+                        <tr>
+                            <td>Họ và tên</td>
+                            <td><input id="hoten" type="text" name="txtHoTen"></td>
+                        </tr>
+                        <td><br></td>
+                        <tr>
+                            <td>Ngày sinh</td>
+                            <td>
+                                <select name="ngay">
+                                    <option value="01" selected>01</option>
+                                    <option value="02" selected>02</option>
+                                    <option value="03" selected>03</option>
+                                    <option value="04" selected>04</option>
+                                    <option value="05" selected>05</option>
+                                    <option value="06" selected>06</option>
+                                    <option value="07" selected>07</option>
+                                    <option value="08" selected>08</option>
+                                    <option value="09" selected>09</option>
+                                    <option value="10" selected>10</option>
+                                    <option value="11" selected>11</option>
+                                    <option value="12" selected>12</option>
+                                    <option value="13" selected>13</option>
+                                    <option value="14" selected>14</option>
+                                    <option value="15" selected>15</option>
+                                    <option value="16" selected>16</option>
+                                    <option value="17" selected>17</option>
+                                    <option value="18" selected>18</option>
+                                    <option value="19" selected>19</option>
+                                    <option value="20" selected>20</option>
+                                    <option value="21" selected>21</option>
+                                    <option value="22" selected>22</option>
+                                    <option value="23" selected>23</option>
+                                    <option value="24" selected>24</option>
+                                    <option value="25" selected>25</option>
+                                    <option value="26" selected>26</option>
+                                    <option value="27" selected>27</option>
+                                    <option value="28" selected>28</option>
+                                    <option value="29" selected>29</option>
+                                    <option value="30" selected>30</option>
+                                    <option value="31" selected>31</option>
+                                </select>
+                                <select name="thang">
+                                    <option value="01" selected>01</option>
+                                    <option value="02" selected>02</option>
+                                    <option value="03" selected>03</option>
+                                    <option value="04" selected>04</option>
+                                    <option value="05" selected>05</option>
+                                    <option value="06" selected>06</option>
+                                    <option value="07" selected>07</option>
+                                    <option value="08" selected>08</option>
+                                    <option value="09" selected>09</option>
+                                    <option value="10" selected>10</option>
+                                    <option value="11" selected>11</option>
+                                    <option value="12" selected>12</option>
+                                </select>
+                                </aside>
+                                <input id="nam" type="text" name="txtNam">
+                            </td>
+                        </tr>
+                        <td><br></td>
+                        <tr>
+                            <td>Giới tính</td>
+                            <td>
+                                <input type="radio" name="radgioitinh" value="nam" checked>Nam
+                                <input type="radio" name="radgioitinh" value="nu">Nữ
+                            </td>
+                        </tr>
+                        <td><br></td>
+                        <tr>
+                        <tr>
+                            <td>Địa chỉ</td>
+                            <td><textarea></textarea></td>
+                        </tr>
+                        <td><br></td>
+                        <tr>
+                            <td>Điện thoại</td>
+                            <td><input type=text></td>
+                        </tr>
+                        <td><br></td>
+                        <td><br></td>
+                        <tr>
+                            <td>Điện thoại 2</td>
+                            <td><input type=text></td>
+                        </tr>
+                        <td><br></td>
+                        <tr>
+                            <td>Email</td>
+                            <td><input type=email required></td>
+                        </tr>
+                        <td><br></td>
+                        <tr>
+                            <td>Email 2</td>
+                            <td><input id="email" type="email" name="txtEmail">
+                            </td>
+                        </tr>
+                        <td><br></td>
+                        <tr>
+                            <td>Avarta</td>
+                            <td><input id="huy" type="file"></td>
+                        </tr>
+                    </table>
+                </fieldset>
+                <br><br>
+                <fieldset>
+                    <legend><b>Thông tin đăng nhập</b></legend>
+                    <table>
+                        <tr>
+                            <td>Tên đăng nhập</td>
+                            <td><input id="tendangnhap" type="text" name="txtTenDangNhap"></td>
+                        </tr>
+                        <td><br></td>
+                        <tr>
+                            <td>Mật khẩu</td>
+                            <td><input id="matkhau" type="password" name="txtMatKhau"></td>
+                        </tr>
+                        <td><br></td>
+                        <tr>
+                            <td>Nhập lại mật khẩu</td>
+                            <td><input id="nhaplaimatkhau" type="password" name="txtNhapLaiMatKhau"></td>
+                        </tr>
+                        <td><br></td>
+                    </table>
+                    <input id="phim" type="submit" value="Đăng nhập" onClick="return KiemTra()">
+                    &nbsp;<input id="phim" type="reset" value="Hủy">
+                </fieldset>
+                <td><br></td>
+            </form>
+        </div>
+        <script>
+            let cart = [];
+            function addToCart(name, price) {
+                cart.push({ name, price });
+                updateCart();
+            }
+            function updateCart() {
+                let cartDisplay = document.getElementById('cart');
+                cartDisplay.innerHTML = '<h3>Các sản phẩm</h3>';
+                let totalPrice = 0;
+                cart.forEach(item => {
+                    cartDisplay.innerHTML += `<p>${item.name} - $${item.price}</p>`;
+                    totalPrice += item.price;
+                });
+                cartDisplay.innerHTML += `<strong>Tổng giá tiền: $ ${totalPrice}<p style="background-color: red; width:110px; border-radius: 5px; text-align: center;"> Thanh toán </p> <p style="background-color: #bebebe; width: 110px; height: 36px; border-radius: 5px; text-align: center;">Hủy</p> </strong>`;
+            } product
+        </script>
+        <div id="footer">
+            <div id="cuoi1">
+                <div id="bla"></div>
+                <p><b>NỘI THẤT KHANK</b></p>
+                Nội Thất KHANK là thương hiệu đến từ VIỆT NAM với gần 0.0 năm kinh nghiệm trong việc sản xuất và xuất
+                khẩu
+                nội thất đạt chuẩn quốc tế.
+            </div>
+            <div id="cuoi2">
+                <div id="bla"></div>
+                <p><b>DỊCH VỤ</b></p>
+                Chính Sách Bán Hàng <br>
+                Chính Sách Giao Hàng & Lắp Đặt <br>
+                Chính Sách Đổi Trả <br>
+                Chính Sách Bảo Hành & Bảo Trì <br>
+                Khách Hàng Thân Thiết - KHANKmie <br>
+                Chính Sách Đối Tác Bán Hàng
+            </div>
+            <div id="cuoi3">
+                <div id="bla"></div>
+                <p><b>THÔNG TIN LIÊN HỆ</b></p>
+                Showroom: 162 HT17, P. Hiệp Thành, Q. 12, TP. HCM | Hotline: 0869 6*2 9**
+                Experience Store 1: S05.03-S18 phân khu The Rainbow | Vinhomes Grand Park, TP. Thủ Đức | Hotline: 0869
+                6*2 9** <br>
+                Experience Store 2: S3.03-Sh15 phân khu Sapphire | Vinhomes Smart City, Hà Nội | Hotline: 0869 6*2 9**
+                <br>
+                Experience Store 3: S2.09-Sh19 phân khu Sapphire | Vinhomes Ocean Park, Hà Nội | Hotline: 0869 6*2 9**
+                <br>
+                0869 6*2 9** (Hotline/Zalo) <br>
+                0869 6*2 9** (Đội Giao Hàng) <br>
+                cskh@khank.com.vn <br>
+                Công Ty Cổ Phần Hợp Tác Kinh Tế Và Xuất Nhập Khẩu NHK - STK: ************** - ****** CN HCM
+
+            </div>
+            <div id="cuoi4">
+                <div id="bla"></div>
+                <p><b>FANPAGE</b></p>
+            </div>
+            <div id="nguon">
+                <b>Web được sử dụng với mục đích làm bài báo cáo môn TH thiết kế web <br>
+                    Không mang bất cứ mục đích gì khác
+                    <b>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
